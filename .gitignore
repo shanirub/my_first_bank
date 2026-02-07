@@ -1,0 +1,6 @@
+notes
+*.env
+__pycache__/
+*.pyc
+.idea
+CLAUDE.md
